@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+xgboost
+scikit-learn
+MAPIE==0.9.1
+matplotlib
+seaborn
+joblib
